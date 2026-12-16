@@ -16,7 +16,7 @@ yhsww@uece:~$ ls ~/projects
 
 | path | description | stack |
 |---|---|---|
-| [`n8n-poc-contencao-llm/`](https://github.com/yhsww/n8n-poc-contencao-llm) | finds paths from LLM-controlled arguments to sensitive operations in n8n | python |
+| [`n8n-llm-containment/`](https://github.com/yhsww/n8n-llm-containment) | finds paths from LLM-controlled arguments to sensitive operations in n8n | python |
 | [`juice-shop-scenario-runner/`](https://github.com/yhsww/juice-shop-scenario-runner) | 140 functional scenarios on OWASP Juice Shop, evidence per step | python, playwright |
 | [`juice-shop-review/`](https://github.com/yhsww/juice-shop-review) | blind review of those scenarios by two evaluators | django |
 | [`sast-llm/`](https://github.com/yhsww/sast-llm) | SAST findings into security test cases with LLMs | python, rag |
