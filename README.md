@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-ESTAGIANDO-000000?style=for-the-badge&labelColor=555555&logo=hammer&logoColor=white"/>
+<img src="https://img.shields.io/badge/STATUS-PESQUISANDO-000000?style=for-the-badge&labelColor=555555&logo=hammer&logoColor=white"/>
 <img src="https://img.shields.io/badge/STACK-PYTHON_%26_JAVA-000000?style=for-the-badge&labelColor=555555"/>
 <img src="https://img.shields.io/badge/LOC-FORTALEZA_CE-000000?style=for-the-badge&labelColor=555555"/>
 <br/>
@@ -21,7 +21,7 @@
 
 ## Sobre mim
 
-Estudante de **Ciência da Computação na UECE** e **estagiária no GESAD** (Grupo de Engenharia de Software e Sistemas Distribuídos). Programo em **Python** e **Java**, automatizo **testes** e pesquiso **segurança de agentes de IA**.
+Estudante de **Ciência da Computação na UECE** e **pesquisadora no GESAD** (Grupo de Engenharia de Software e Sistemas Distribuídos). Programo em **Python** e **Java**, automatizo **testes** e pesquiso **segurança de agentes de IA**.
 
 Já passei por **monitoria** na UECE, **pesquisa** com LLMs aplicados à segurança e projetos **full stack** e **mobile**.
 
