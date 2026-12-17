@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1b4b72&height=170&section=header&text=Yhasmin%20S.&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Desenvolvimento%20%C2%B7%20Testes%20%C2%B7%20Seguran%C3%A7a%20de%20IA&descAlignY=60&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7f1d1d&height=170&section=header&text=Yhasmin%20S.&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Desenvolvimento%20%C2%B7%20Testes%20%C2%B7%20Seguran%C3%A7a%20de%20IA&descAlignY=60&descSize=16" width="100%"/>
 
 <a href="https://github.com/yhsww">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&background=0D111700&center=true&vCenter=true&width=640&height=60&lines=yhsww%40uece%3A~%24+whoami;Estudante+de+CC+na+UECE;yhsww%40uece%3A~%24+ls+--stack;python%2F++java%2F++kotlin%2F++react%2F;Testes%2C+backend+e+seguran%C3%A7a+de+IA" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF5A5A&background=0D111700&center=true&vCenter=true&width=640&height=60&lines=yhsww%40uece%3A~%24+whoami;Estudante+de+CC+na+UECE;yhsww%40uece%3A~%24+ls+--stack;python%2F++java%2F++kotlin%2F++react%2F;Testes%2C+backend+e+seguran%C3%A7a+de+IA" alt="typing"/>
 </a>
 
 <br/>
@@ -78,12 +78,10 @@ Site de revisão cega dos cenários de teste, com dois avaliadores e relatório 
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yhsww&theme=github_dark" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=yhsww&hide_border=true&bg_color=0d1117&title_color=FF5A5A&text_color=c9d1d9&show_icons=true&icon_color=FF5A5A&ring_color=FF5A5A" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yhsww&hide_border=true&bg_color=0d1117&title_color=FF5A5A&text_color=c9d1d9&layout=compact" width="49%"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yhsww&theme=github_dark" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yhsww&theme=github_dark" width="49%"/>
-
-<img src="https://streak-stats.demolab.com?user=yhsww&theme=github-dark-blue&hide_border=true" width="70%"/>
+<img src="https://streak-stats.demolab.com?user=yhsww&theme=dark&hide_border=true&ring=FF5A5A&fire=FF5A5A&currStreakLabel=FF5A5A&currStreakNum=FFFFFF" width="70%"/>
 
 </div>
 
