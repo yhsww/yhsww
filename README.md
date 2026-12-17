@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/STACK-PYTHON_%26_JAVA-000000?style=for-the-badge&labelColor=555555"/>
 <img src="https://img.shields.io/badge/LOC-FORTALEZA_CE-000000?style=for-the-badge&labelColor=555555"/>
 <br/>
-<img src="https://img.shields.io/badge/FOCUS-TESTES_%26_SEGURAN%C3%87A_DE_IA-000000?style=for-the-badge&labelColor=555555"/>
+<img src="https://img.shields.io/badge/FOCUS-DESENVOLVIMENTO_%26_SEGURAN%C3%87A_DE_IA-000000?style=for-the-badge&labelColor=555555"/>
 <img src="https://img.shields.io/badge/UECE-CI%C3%8ANCIA_DA_COMPUTA%C3%87%C3%83O-000000?style=for-the-badge&labelColor=555555"/>
 
 </div>
