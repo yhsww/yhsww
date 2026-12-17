@@ -1,6 +1,6 @@
 ```console
 yhsww@uece:~$ whoami
-yhasmin — desenvolvedora | ciência da computação @ uece, fortaleza/ce
+yhasmin — dev | ciência da computação @ uece, fortaleza/ce
 
 yhsww@uece:~$ cat sobre.txt
 backend, full stack e automação de testes
@@ -13,7 +13,6 @@ typescript  react  next.js  tailwind
 kotlin  jetpack-compose  room  c
 
 yhsww@uece:~$ cat status.txt
-aberta a oportunidades de desenvolvimento (estágio / júnior)
 ```
 
 ```console
