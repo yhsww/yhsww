@@ -7,7 +7,7 @@ My work includes building web and mobile applications, automating tests and stud
 
 ### Interests
 
-Software develoment and testing &nbsp;·&nbsp; AI security &nbsp;·&nbsp; Web and mobile
+Software development and testing &nbsp;·&nbsp; AI security &nbsp;·&nbsp; Web and mobile
 
 ### Tech stack
 
