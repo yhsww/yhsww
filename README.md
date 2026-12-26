@@ -1,36 +1,17 @@
-# Hi!, I'm Yhasmin 😁
+<div align="center">
 
-## About me:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7f1d1d&height=160&section=header&text=Yhasmin%20S.&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20student%20at%20UECE&descAlignY=60&descSize=16" width="100%"/>
 
-I'm a Computer Science student at the Universidade Estadual do Ceará (UECE), focused on software development, test automation and AI security.
+Member of GESAD. Still learning, mostly through study and research projects.
 
-I am a researcher at the Software Engineering and Distributed Systems Group (GESAD).
+### Interests
 
-Currently, I automate end-to-end tests with Playwright and pytest, research the security of AI agents and build full stack and Android projects.
+🧪 Software testing &nbsp;·&nbsp; 🔐 AI security &nbsp;·&nbsp; 💻 Web and mobile
 
-I like building, testing and finding the point where things break.
+### Stack I've used in projects
 
-## 🛠️ Skills
-
-**Languages**
-
-![Languages](https://skillicons.dev/icons?i=py,java,kotlin,ts,js,c,html,css&perline=5)
-
-**Frameworks**
-
-![Frameworks](https://skillicons.dev/icons?i=react,nextjs,tailwind,spring,django)
-
-**Database / Backend**
-
-![DatabaseAndBackend](https://skillicons.dev/icons?i=fastapi,sqlite)
-
-**Tools**
-
-![Tools](https://skillicons.dev/icons?i=git,github,githubactions,docker,maven,linux,androidstudio&perline=5)
-
-## Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=yhsww&show_icons=true&theme=dark&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yhsww&layout=compact&theme=dark&hide_border=true)
+<img src="https://skillicons.dev/icons?i=py,java,spring,react,ts,kotlin,git,docker" alt="Python, Java, Spring, React, TypeScript, Kotlin, Git, Docker"/>
 
 [LinkedIn](https://www.linkedin.com/in/yhasmin-s) · [Portfolio](https://yhsww.github.io)
+
+</div>
