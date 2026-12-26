@@ -7,13 +7,11 @@ I learn by building: study and research projects where I write the code, test it
 
 ### Interests
 
-Software developing and testing &nbsp;·&nbsp; AI security &nbsp;·&nbsp; Web and mobile
+Software develoment and testing &nbsp;·&nbsp; AI security &nbsp;·&nbsp; Web and mobile
 
 ### Stack I've used in projects
 
 <img src="https://skillicons.dev/icons?i=py,java,js,ts,c,html,css,react,nextjs,tailwind,spring,kotlin,git,docker&perline=7" alt="Python, Java, JavaScript, TypeScript, C, HTML, CSS, React, Next.js, Tailwind, Spring, Kotlin, Git, Docker"/>
-
-Also: Playwright.
 
 [LinkedIn](https://www.linkedin.com/in/yhasmin-s) · [Portfolio](https://yhsww.github.io)
 
