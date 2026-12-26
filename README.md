@@ -6,7 +6,7 @@ Member of GESAD. Still learning, mostly through study and research projects.
 
 ### Interests
 
-🧪 Software testing &nbsp;·&nbsp; 🔐 AI security &nbsp;·&nbsp; 💻 Web and mobile
+Software developing and testing &nbsp;·&nbsp; AI security &nbsp;·&nbsp; Web and mobile
 
 ### Stack I've used in projects
 
