@@ -11,9 +11,9 @@ Software developing and testing &nbsp;·&nbsp; AI security &nbsp;·&nbsp; Web an
 
 ### Stack I've used in projects
 
-<img src="https://skillicons.dev/icons?i=py,java,kotlin,js,ts,c,html,css,react,nextjs,tailwind,spring,django,fastapi,sqlite,maven,git,github,githubactions,docker,linux,androidstudio&perline=8" alt="Python, Java, Kotlin, JavaScript, TypeScript, C, HTML, CSS, React, Next.js, Tailwind, Spring, Django, FastAPI, SQLite, Maven, Git, GitHub, GitHub Actions, Docker, Linux, Android Studio"/>
+<img src="https://skillicons.dev/icons?i=py,java,js,ts,c,html,css,react,nextjs,tailwind,spring,kotlin,git,docker&perline=7" alt="Python, Java, JavaScript, TypeScript, C, HTML, CSS, React, Next.js, Tailwind, Spring, Kotlin, Git, Docker"/>
 
-Also: Playwright, pytest, Jetpack Compose and Room.
+Also: Playwright.
 
 [LinkedIn](https://www.linkedin.com/in/yhasmin-s) · [Portfolio](https://yhsww.github.io)
 
