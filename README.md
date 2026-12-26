@@ -2,8 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7f1d1d&height=160&section=header&text=Yhasmin%20S.&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20student%20at%20UECE&descAlignY=60&descSize=16" width="100%"/>
 
-I study Computer Science at UECE and I'm a member of GESAD, the Software Engineering and Distributed Systems Group.
-I learn by building: study and research projects where I write the code, test it and try to understand where it breaks.
+I'm a Computer Science student at UECE, interested in software development, security and AI.
+At GESAD, my research group, and in my own projects, I build applications, test them and study how AI can help find security flaws, and where it introduces new ones.
 
 ### Interests
 
