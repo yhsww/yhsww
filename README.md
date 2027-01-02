@@ -11,7 +11,7 @@ Software development and testing &nbsp;·&nbsp; AI security &nbsp;·&nbsp; Web a
 
 ### Tech stack
 
-<img src="https://skillicons.dev/icons?i=py,java,js,ts,c,html,css,react,nextjs,tailwind,spring,kotlin,git,docker&perline=7" alt="Python, Java, JavaScript, TypeScript, C, HTML, CSS, React, Next.js, Tailwind, Spring, Kotlin, Git, Docker"/>
+<img src="https://skillicons.dev/icons?i=py,java,js,ts,c,html,css,react,angular,nextjs,tailwind,spring,django,fastapi,kotlin,postgres,redis,kafka,nginx,cypress,git,githubactions,docker&perline=8" alt="Python, Java, JavaScript, TypeScript, C, HTML, CSS, React, Angular, Next.js, Tailwind, Spring, Django, FastAPI, Kotlin, PostgreSQL, Redis, Kafka, nginx, Cypress, Git, GitHub Actions, Docker"/>
 
 [LinkedIn](https://www.linkedin.com/in/yhasmin-s) · [Portfolio](https://yhsww.github.io)
 
